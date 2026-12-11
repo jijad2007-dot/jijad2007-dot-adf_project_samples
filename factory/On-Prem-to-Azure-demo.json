@@ -1,0 +1,16 @@
+{
+	"name": "On-Prem-to-Azure-demo",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6adb5353-00bf-4622-a96a-410bbc194022",
+		"tenantId": "4b087abe-6413-4588-be41-1f80a0c6dd80"
+	}
+}
